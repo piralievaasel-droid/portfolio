@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Full-Stack Developer</title>
+<link rel="stylesheet" href="style.css">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header id="hdr">
+  <nav>
+    <a href="#hero" class="logo">dev.portfolio</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nl">Обо мне</a></li>
+      <li><a href="#skills" class="nl">Навыки</a></li>
+      <li><a href="#projects" class="nl">Проекты</a></li>
+      <li><a href="#contact" class="nl">Контакты</a></li>
+    </ul>
+    <div class="hamburger" id="ham">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-glow2"></div>
+    <div class="hero-inner wrap">
+      <p class="hero-eyebrow">Казахстан / Full-Stack Developer &nbsp;/&nbsp; Open to work</p>
+      <h1>Full-Stack<br><span class="accent">Developer</span></h1>
+      <p class="hero-role">// <span id="typewriter">Python · HTML · CSS · JS</span></p>
+      <p class="hero-desc">
+        Изучаю программирование и создаю свои проекты:
+Telegram-ботов, базы данных, сайты и небольшие приложения.
+Постепенно развиваюсь во frontend и backend, изучаю новые технологии
+и стараюсь применять знания на практике.
+      </p>
+      <div class="hero-btns">
+        <button class="btn btn-solid" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">
+          Мои проекты
+        </button>
+        <a href="#contact" class="btn btn-outline">Связаться</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="wrap">
+      <p class="sec-label">Обо мне</p>
+      <h2 class="sec-title">Немногг обо мне</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p> Я — <strong>начинающий разработчик</strong> из Казахстана, сейчас учусь и параллельно создаю собственные проекты.
+Начинала с Python, Telegram-ботов и баз данных, постепенно изучаю frontend-разработку.
+</p>
+
+<p> Мне нравится не только изучать теорию, но и делать реальные проекты:
+ботов, сайты, учебные системы и базы данных.
+Стараюсь постоянно практиковаться и развивать навыки программирования. </p>
+
+<p> Сейчас продолжаю обучение, изучаю новые технологии и хочу получить больше опыта в реальной разработке. </p>
+        </div>
+        <div class="facts">
+          <div class="fact">
+            <span class="fact-label">Город</span>
+            <span class="fact-val">Астана, Казахстан</span>
+          </div>
+          <div class="fact">
+            <span class="fact-label">Статус</span>
+            <span class="fact-val">Изучаю разработку и работаю над проектами. </span>
+          </div>
+          <div class="fact">
+            <span class="fact-label">Основное</span>
+            <span class="fact-val">Python, веб-разработка, базы данных</span>
+          </div>
+          <div class="fact">
+            <span class="fact-label">Изучаю</span>
+            <span class="fact-val">JavaScript, React, улучшение навыков SQL</span>
+          </div>
+          <div class="fact">
+            <span class="fact-label">Языки</span>
+            <span class="fact-val">русский, казахский </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="wrap">
+      <p class="sec-label">Навыки</p>
+      <h2 class="sec-title">С чем я работаю</h2>
+      <p class="skills-intro">
+        Технологии и инструменты, которые я использовала в учебных
+и собственных проектах. Уровень указан примерно и отражает
+мой текущий опыт.
+      </p>
+      <div class="skills-grid">
+        <div class="skill-item" data-pct="80">
+          <div class="skill-name">Python</div>
+          <div class="skill-level">Уверенно</div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill-item" data-pct="75">
+          <div class="skill-name">HTML / CSS</div>
+          <div class="skill-level">Уверенно</div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill-item" data-pct="55">
+          <div class="skill-name">JavaScript</div>
+          <div class="skill-level">Изучаю</div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill-item" data-pct="70">
+          <div class="skill-name">MySQL / SQL</div>
+          <div class="skill-level">Изучаю</div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill-item" data-pct="65">
+          <div class="skill-name">Telegram API</div>
+          <div class="skill-level">Использовала в проектах</div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill-item" data-pct="60">
+          <div class="skill-name">Google Sheets API</div>
+          <div class="skill-level">Использовала в проектах</div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill-item" data-pct="55">
+          <div class="skill-name">Make (Integromat)</div>
+          <div class="skill-level">Автоматизация</div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill-item" data-pct="45">
+          <div class="skill-name">React</div>
+          <div class="skill-level">Изучаю сейчас</div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+        <div class="skill-item" data-pct="70">
+          <div class="skill-name">Git / GitHub</div>
+          <div class="skill-level">Использую регулярно</div>
+          <div class="skill-bar"><div class="skill-fill"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects">
+    <div class="wrap">
+      <p class="sec-label">Проекты</p>
+      <h2 class="sec-title">Мои проекты</h2>
+      <div class="filter-row">
+        <button class="filter-btn active" data-f="all">Все</button>
+        <button class="filter-btn" data-f="database">Database</button>
+        <button class="filter-btn" data-f="web">Сайты</button>
+        <button class="filter-btn" data-f="python">Python</button>
+        <button class="filter-btn" data-f="game">Игры</button>
+      </div>
+      <div class="projects-grid">
+
+                <article class="proj-card" data-cat="database">
+          <span class="proj-badge">Учебный проект</span>
+          <h3 class="proj-title">Food Delivery Database</h3>
+          <p class="proj-desc">
+            Полноценная реляционная база данных для сервиса доставки еды. Включает 12 таблиц: пользователи, рестораны, меню, заказы, платежи, доставки, промокоды и отзывы. Реализованы VIEW для аналитики заказов, триггеры для проверки данных и хранимые процедуры. Спроектировано на основе ER-диаграммы.
+</p>
+          <div class="proj-tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Triggers</span>
+            <span class="tag">Stored Procedures</span>
+            <span class="tag">ER Diagram</span>
+          </div>
+          <div class="proj-links">
+            <a href=" https://piralievaasel-droid.github.io/restaurant-database/"
+   target="_blank"
+   class="btn btn-outline">
+   GitHub
+</a>
+          </div>
+        </article>
+
+<article class="proj-card" data-cat="web">
+          <span class="proj-badge">Учебный проект</span>
+          <h3 class="proj-title">Iceland & Faroe Islands Tour Site</h3>
+
+<p class="proj-desc">
+  Лендинг для турагентства с несколькими секциями.
+  Есть главный экран с параллакс-фоном, карточки туров с ценами,
+  фотогалерея с картой, FAQ, отзывы и контакты.
+  Адаптирован под все устройства.
+</p>
+
+<div class="proj-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Responsive</span>
+            <span class="tag">Google Maps</span>
+          </div>
+          <div class="proj-links">
+            <a href=" https://piralievaasel-droid.github.io/iceland-tour-site/"
+   target="_blank"
+   class="btn btn-outline">
+   GitHub
+</a>
+          </div>
+        </article>
+
+        <article class="proj-card" data-cat="web">
+  <span class="proj-badge">Full‑stack pet‑проект</span>
+  <h3 class="proj-title">LapTech — каталог ноутбуков</h3>
+  <p class="proj-desc">
+    Интернет-магазин ноутбуков с фильтрацией по брендам, поиском, корзиной,
+    сравнением товаров, профилем пользователя и симуляцией оплаты картой.
+    Реализована аутентификация (вход/выход), управление корзиной и данными профиля.
+    Фронтенд на React + TypeScript, бэкенд на Node.js + Express, данные в MongoDB.
+  </p>
+  <div class="proj-tags">
+    <span class="tag">React</span>
+    <span class="tag">TypeScript</span>
+    <span class="tag">Vite</span>
+    <span class="tag">Node.js</span>
+    <span class="tag">Express</span>
+    <span class="tag">MongoDB</span>
+    <span class="tag">REST API</span>
+  </div>
+  <div class="proj-links">
+    <a href="https://piralievaasel-droid.github.io/laptech/" target="_blank" class="btn btn-outline">GitHub</a>
+  </div>
+</article>
+
+        <article class="proj-card" data-cat="python">
+          <span class="proj-badge">Учебный проект</span>
+          <h3 class="proj-title">Cafe Inventory Telegram Bot</h3>
+          <p class="proj-desc">
+             Telegram-бот для учёта товаров в кафе. Позволяет отслеживать расход продукции,
+    формировать список закупок и уведомлять администратора, если количество товара
+    становится ниже нормы. Данные связаны с Google Таблицами, часть процессов
+    автоматизирована. </p>
+          <div class="proj-tags">
+            <span class="tag">Python</span>
+            <span class="tag">aiogram 3</span>
+            <span class="tag">Google Sheets API</span>
+            <span class="tag">FSM</span>
+          </div>
+          <div class="proj-links">
+            <a href=" https://piralievaasel-droid.github.io/cafe-bot/"
+   target="_blank"
+   class="btn btn-outline">
+   GitHub
+</a>
+          </div>
+        </article>
+
+        <article class="proj-card" data-cat="game">
+          <span class="proj-badge">Учебный проект</span>
+          <h3 class="proj-title">QuizUp — School Subject Quiz</h3>
+          <p class="proj-desc">
+  Викторина по школьным предметам в формате отдельного приложения. Упакована в APK. Игроки отвечают на вопросы по разным темам, есть система баллов и экран результатов.
+</p>
+          <div class="proj-tags">
+            <span class="tag">Game</span>
+            <span class="tag">Quiz</span>
+            <span class="tag">APK</span>
+          </div>
+          <div class="proj-links">
+            <a href=" https://piralievaasel-droid.github.io/quizup-app/" target="_blank" class="btn btn-outline">GitHub</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <p class="sec-label">Контакты</p>
+      <h2 class="sec-title">Связаться со мной</h2>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p>
+            Ищу стажировку или первую работу в разработке. Если есть проект или команда —
+  пишите, буду рада обсудить возможности сотрудничества.
+          </p>
+          <p>I respond to all messages.</p>
+          <div class="social-row">
+  <a href="https://github.com/piralievaasel-droid" target="_blank" class="social-btn">GitHub</a>
+
+  <a href="https://t.me/thn0300" target="_blank" class="social-btn">Telegram</a>
+
+  <a href="mailto:piralievaasel@gmail.com" class="social-btn">
+    Email
+  </a>
+</div>
+        </div>
+        <div>
+          <div class="form-card" id="formCard">
+            <form id="cf" action="https://formspree.io/f/xgoqdgro" method="POST" novalidate>
+              <div class="form-group" id="fg-name">
+                <label for="cf-name">Имя</label>
+                <input id="cf-name" name="name" type="text" placeholder="Your name">
+                <div class="form-err">Асель</div>
+              </div>
+              <div class="form-group" id="fg-email">
+  <label for="cf-email">Email</label>
+  <input id="cf-email" name="email" type="email" placeholder="your@email.com">
+  <div class="form-err">Введите корректный email</div>
+</div>
+              <div class="form-group" id="fg-msg">
+                <label for="cf-msg">Сообщение</label>
+                <textarea id="cf-msg" name="message" placeholder="Ваше сообщение"></textarea>
+                <div class="form-err"> Введите сообщение</div>
+              </div>
+              <button type="submit" class="btn btn-solid form-submit">Отправить</button>
+            </form>
+          </div>
+          <div class="success-box" id="successBox">
+            <h3>Cообщение отправлено</h3>
+            <p>Спасибо за обращение. Я скоро отвечу.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span id="yr"></span> &nbsp;—&nbsp; Сделано на HTML, CSS & vanilla JS
+</footer>
+
+<button id="btt" aria-label="Back to top">&#8593;</button>
+<script src="script.js"></script>
+</body>
+</html>
